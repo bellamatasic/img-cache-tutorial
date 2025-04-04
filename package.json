@@ -15,5 +15,8 @@
 		"typescript": "^5.5.2",
 		"vitest": "~3.0.7",
 		"wrangler": "^4.7.1"
+	},
+	"dependencies": {
+		"replicate": "^1.0.1"
 	}
 }
